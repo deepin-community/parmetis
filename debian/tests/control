@@ -1,0 +1,2 @@
+Tests: build1
+Depends: g++, libparmetis-dev, mpi-default-bin

@@ -1,0 +1,27 @@
+Index: parmetis/CMakeLists.txt
+===================================================================
+--- parmetis.orig/CMakeLists.txt	2012-08-22 12:42:17.910939909 +1200
++++ parmetis/CMakeLists.txt	2012-08-22 12:58:42.286575627 +1200
+@@ -33,9 +33,9 @@
+ include_directories(${METIS_PATH}/include)
+ 
+ # List of directories that cmake will look for CMakeLists.txt
+-add_subdirectory(${METIS_PATH}/libmetis ${CMAKE_BINARY_DIR}/libmetis)
+-add_subdirectory(include)
++add_subdirectory(metis)
+ add_subdirectory(libparmetis)
++add_subdirectory(include)
+ add_subdirectory(programs)
+ 
+ # This is for testing during development and is not being distributed
+Index: parmetis/metis/CMakeLists.txt
+===================================================================
+--- parmetis.orig/metis/CMakeLists.txt	2012-08-22 12:42:17.910939909 +1200
++++ parmetis/metis/CMakeLists.txt	2012-08-22 12:49:01.223252418 +1200
+@@ -23,5 +23,6 @@
+ include_directories(include)
+ # Recursively look for CMakeLists.txt in subdirs.
+ add_subdirectory("include")
++add_subdirectory(GKlib)
+ add_subdirectory("libmetis")
+ add_subdirectory("programs")

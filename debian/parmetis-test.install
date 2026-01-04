@@ -1,0 +1,4 @@
+usr/bin/ptest   /usr/bin
+usr/bin/mtest   /usr/bin
+debian/mtest.1 /usr/share/man/man1
+debian/ptest.1 /usr/share/man/man1

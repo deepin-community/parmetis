@@ -1,0 +1,10 @@
+Document: parmetis-doc
+Title: ParMETIS Parallel Graph Partitioning and Sparse Matrix Ordering
+Author: George Karypis
+Abstract: ParMETIS is an MPI-based parallel library that implements a variety
+ of algorithms for partitioning unstructured graphs, meshes, and for computing
+ fill-reducing orderings of sparse matrices.
+Section: Science/Mathematics
+
+Format: pdf
+Files: /usr/share/doc/parmetis-doc/*.pdf.gz
